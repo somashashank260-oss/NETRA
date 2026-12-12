@@ -43,14 +43,14 @@
             <article class="kpi-card">
                 <span>Rover Online
                 </span>
-                <h1 id="online-count">6/6</h1>
+                <h1 id="online-count">6 / 6</h1>
                 <p>Active rover units</p>
         
             </article>
             <article class="kpi-card">
                 <span>Average battery
                 </span>
-                <h1 id="average-battery">52%</h1>
+                <h1 id="average-battery">52 %</h1>
                 <p>Fleet battery level</p>
             </article>
 
@@ -64,11 +64,49 @@
   <article class="kpi-card">
                 <span>Distance today</span>
 
-                <h1 id="distance">14.3Km</h1>
+                <h1 id="distance">14.3 Km</h1>
                 <p>Total simulated distance</p>
             </article>
 
+
         </section>
+        <section id="dashboard" class="section-heading">
+            <div>
+            <h2>Fleet Overview</h2>
+            <p>Monitor all campus rover activities</p>
+        </div>
+        <span class="live-tag"> LIVE MONITORING</span>
+        </section>
+
+<!--======================= Fleet table====================== -->
+<section class="panel" id="fleet">
+    <div class="panel-title">
+        <h2>Fleet Management</h2>
+        <p>Campus rover information</p>
+    </div>  
+<input type="search" id="rover-search" placeholder="Search Rover..."">
+</section>
+
+<div class="table-container">
+<table>
+    <thead>
+<tr>
+    <th>Rover Id</th>
+    <th>Zone</th>
+    <th>Status</th>
+    <th>Battery</th>
+    <th>temperature</th>
+</tr>
+    </thead>
+<tbody id="fleet-body"></tbody>
+    </table>
+
+
+
+</div>
+
+
+
      </main>
     <script src="/script.js"></script>
 </body>
